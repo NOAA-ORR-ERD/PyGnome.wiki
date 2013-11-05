@@ -23,4 +23,4 @@ cd to "C:\Program Files (x86)\Microsoft Visual Studio 9.0\VC" and run
 > vcvarsall x86 
 ```
 
-Again, this problem was seen if user didn't start with clean 32-bit install of [Python 2.7.5 (http://www.python.org/download/). 
+Again, this problem was seen if user couldn't start with clean 32-bit install of [Python 2.7.5] (http://www.python.org/download/). In this case, there might be a python install with distutils that is perhaps configured for a 64-bit environment.
