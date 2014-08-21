@@ -2,8 +2,7 @@ Here are some common questions and solutions contributed by our users, to help t
 
 1. [On Windows with Visual Studio 2008, why does build fail with 'basetsd.h' file not found error?](FAQ---Troubleshoot#on-windows-with-visual-studio-2008-why-does-build-fail-with-basetsdh-file-not-found-error)
 2. [On Windows with Visual Studio 2008, how do I manually set the target compiler environment?](FAQ---Troubleshoot#on-windows-with-visual-studio-2008-how-do-i-manually-set-the-target-compiler-environment)
-3. [I did a pull and PyGnome fails when importing oil_library - how do I install?](FAQ---Troubleshoot#on-windows-with-visual-studio-2008-how-do-i-manually-set-the-target-compiler-environment)
-
+3. [I did a pull and PyGnome fails when importing oil_library - how do I install?](FAQ---Troubleshoot#i-did-a-pull-and-pygnome-fails-when-importing-oil_library---how-do-i-install)
 
 #### On Windows with Visual Studio 2008, why does build fail with 'basetsd.h' file not found error? ####
 If you get the following error, then the Visual Studio 2008 environment is not correctly setup.
