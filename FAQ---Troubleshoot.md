@@ -2,7 +2,7 @@ Here are some common questions and solutions contributed by our users, to help t
 
 1. [On Windows with Visual Studio 2008, why does build fail with 'basetsd.h' file not found error?](FAQ---Troubleshoot#on-windows-with-visual-studio-2008-why-does-build-fail-with-basetsdh-file-not-found-error)
 2. [On Windows with Visual Studio 2008, how do I manually set the target compiler environment?](FAQ---Troubleshoot#on-windows-with-visual-studio-2008-how-do-i-manually-set-the-target-compiler-environment)
-
+3. [I did a pull and PyGnome fails when importing oil_library - how do I install?](FAQ---Troubleshoot#on-windows-with-visual-studio-2008-how-do-i-manually-set-the-target-compiler-environment)
 
 
 #### On Windows with Visual Studio 2008, why does build fail with 'basetsd.h' file not found error? ####
@@ -24,3 +24,7 @@ cd to "C:\Program Files (x86)\Microsoft Visual Studio 9.0\VC" and run
 ```
 
 Again, this problem was seen if user couldn't start with clean 32-bit install of [Python 2.7.5] (http://www.python.org/download/). In this case, there might be a python install with distutils that is perhaps configured for a 64-bit environment.
+
+#### I did a pull and PyGnome fails when importing oil_library - how do I install? ####
+1. If you have all other dependencies met, rebuilding PyGnome ($python setup.py develop) will install the missing package.
+2. Or you can manually install it by navigating to oil_library and running $python setup.py install. Can also be build in develop mode - it'll install the package and build the oil library database.
