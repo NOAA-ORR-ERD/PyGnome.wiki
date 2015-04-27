@@ -27,3 +27,4 @@ Again, this problem was seen if user couldn't start with clean 32-bit install of
 #### I did a pull and PyGnome fails when importing oil_library - how do I install? ####
 1. If you have all other dependencies met, rebuilding PyGnome ($python setup.py develop) will install the missing package.
 2. Or you can manually install it by navigating to oil_library and running $python setup.py install. Can also be build in develop mode - it'll install the package and build the oil library database.
+3. If oil_library has previously been installed, but some tests related to oil object are failing. Try rebuilding the database as schema likely updated. This can be done by either running the py_gnome/setup.py or the oil_library/setup.py with the remake_oil_db command: $python setup.py remake_oil_db
