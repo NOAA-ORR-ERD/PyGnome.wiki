@@ -1,11 +1,8 @@
 Here are some common questions and solutions contributed by our users, to help troubleshoot the installation.
 
 1. [On Windows with Visual Studio 2008, why does build fail with 'basetsd.h' file not found error?](FAQ---Troubleshoot#on-windows-with-visual-studio-2008-why-does-build-fail-with-basetsdh-file-not-found-error)
-
 2. [On Windows with Visual Studio 2008, how do I manually set the target compiler environment?](FAQ---Troubleshoot#on-windows-with-visual-studio-2008-how-do-i-manually-set-the-target-compiler-environment)
-
 3. [I did a pull and PyGnome fails when importing oil_library - how do I install?](FAQ---Troubleshoot#i-did-a-pull-and-pygnome-fails-when-importing-oil_library---how-do-i-install)
-
 4. [I did a pull and tests related to substance that previously passed are now failing?](FAQ---Troubleshoot#i-did-a-pull-and-tests-related-to-substance-that-previously-passed-are-now-failing)
 
 #### On Windows with Visual Studio 2008, why does build fail with 'basetsd.h' file not found error? ####
