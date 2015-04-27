@@ -1,8 +1,12 @@
 Here are some common questions and solutions contributed by our users, to help troubleshoot the installation.
 
 1. [On Windows with Visual Studio 2008, why does build fail with 'basetsd.h' file not found error?](FAQ---Troubleshoot#on-windows-with-visual-studio-2008-why-does-build-fail-with-basetsdh-file-not-found-error)
+
 2. [On Windows with Visual Studio 2008, how do I manually set the target compiler environment?](FAQ---Troubleshoot#on-windows-with-visual-studio-2008-how-do-i-manually-set-the-target-compiler-environment)
+
 3. [I did a pull and PyGnome fails when importing oil_library - how do I install?](FAQ---Troubleshoot#i-did-a-pull-and-pygnome-fails-when-importing-oil_library---how-do-i-install)
+
+4. [I did a pull and tests related to substance that previously passed are now failing?](FAQ---Troubleshoot#i-did-a-pull-and-tests-related-to-substance-that-previously-passed-are-now-failing)
 
 #### On Windows with Visual Studio 2008, why does build fail with 'basetsd.h' file not found error? ####
 If you get the following error, then the Visual Studio 2008 environment is not correctly setup.
@@ -27,4 +31,6 @@ Again, this problem was seen if user couldn't start with clean 32-bit install of
 #### I did a pull and PyGnome fails when importing oil_library - how do I install? ####
 1. If you have all other dependencies met, rebuilding PyGnome ($python setup.py develop) will install the missing package.
 2. Or you can manually install it by navigating to oil_library and running $python setup.py install. Can also be build in develop mode - it'll install the package and build the oil library database.
-3. If oil_library has previously been installed, but some tests related to oil object are failing. Try rebuilding the database as schema likely updated. This can be done by either running the py_gnome/setup.py or the oil_library/setup.py with the remake_oil_db command: $python setup.py remake_oil_db
+
+#### I did a pull and tests related to substance that previously passed are now failing? ####
+If oil_library has previously been installed, but some tests related to substance object are failing. Try rebuilding the database as the schema likely updated. This can be done by either running the py_gnome/setup.py or the oil_library/setup.py with the remake_oil_db command: $python setup.py remake_oil_db
