@@ -1,3 +1,5 @@
+## Warning: PyGNOME is now using Python 3 (>=3.8) -- Some of these notes are out of date.
+
 Here are some common questions and solutions contributed by our users, to help troubleshoot the installation.
 
 1. [On Windows with Visual Studio 2008, why does build fail with 'basetsd.h' file not found error?](FAQ---Troubleshoot#on-windows-with-visual-studio-2008-why-does-build-fail-with-basetsdh-file-not-found-error)
