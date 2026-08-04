@@ -1,4 +1,2 @@
-Welcome to the GNOME2 wiki!
+Welcome to the wiki!
 
-* [Install instructions](/NOAA-ORR-ERD/GNOME2#gnome2)
-* [FAQ/Troubleshoot](wiki/FAQ---Troubleshoot)
